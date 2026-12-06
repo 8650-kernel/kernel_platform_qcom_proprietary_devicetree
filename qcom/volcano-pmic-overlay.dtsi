@@ -523,7 +523,7 @@ key_vol_up {
 			};
 
 			L5M: pm8010m_l5: regulator@4400 {
-				reg = <0x4300>;
+				reg = <0x4400>;
 				regulator-name = "pm8010m_l5";
 				regulator-min-microvolt = <1504000>;
 				regulator-max-microvolt = <3544000>;
